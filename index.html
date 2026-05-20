@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <!-- 반응형 필수 코드 -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            /* pc */
+            .box {
+                width: 400px;
+                height: 400px;
+                background-color: aqua;
+            }
+            h1 {
+                font-size: 70px;
+            }
+            
+            /* 768px -tablet */
+            @media (max-width: 768px) {
+                .box {
+                    width: 200px;
+                    height: 200px;
+                    background-color: pink;
+                }
+                h1 {
+                    font-size: 32px;
+                }
+            }
+            /* 390px - mobile */
+            @media (max-width: 390px) {
+                .box {
+                    width: 290px;
+                    height: 290px;
+                    background-color: blue;
+                }
+                h1 {
+                    font-size: 48px;
+                    color: red;
+                }
+
+            }
+        </style>
+    </head>
+    <body>
+        <!-- 반응형 - 화면의 크기에 따라 레이아웃 모습이 변경 하기 -->
+        <!-- pc / tablet /mobile -->
+        <div class="box"></div>
+        <div class="box2"></div>
+        <h1>반응형 첫 수업</h1>
+    </body>
+</html>

@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,
+li {
+    list-style: none;
+}
+a {
+    color: #333;
+    text-decoration: none;
+}
+.inner {
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+    /* background-color: antiquewhite; */
+}
+.header {
+    padding: 30px 0;
+    background-color: #fff;
+}
+/* 상단 */
+.header .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+.visual {
+    width: 100%;
+}
+.visual img {
+    width: 100%;
+    /* display: block; */
+}
+.tablet-visual {
+    display: none;
+}
+.gnb {
+    display: flex;
+    gap: 30px;
+}
+.mb-btn {
+    display: none;
+}
+.content {
+    width: 100%;
+    padding: 10% 0;
+}
+.content .inner {
+    display: flex;
+    gap: 2%;
+}
+.box {
+    width: calc(100% / 3);
+
+    padding: 5% 2%;
+    background-color: #e3c5f3;
+}
+/* flex 반응형 */
+.flex-wrap{
+    padding: 50px;
+}
+.cardList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.cardList li {
+    width: calc((100% - 60px) / 4);
+    padding: 40px;
+    background-color: aqua;
+}
+/* 하단 */
+footer{
+    background-color: #333;
+    color: #aaa;
+    padding: 50px 0;
+}
+footer a{
+    color: #aaa;
+}
+footer .inner{
+    display: flex;
+    justify-content: space-between;
+}
+.ft-info ul{
+    display: flex;
+    gap: 15px;
+}
+.ft-br{
+    display: none;
+}

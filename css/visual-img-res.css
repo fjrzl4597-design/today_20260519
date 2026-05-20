@@ -1,0 +1,75 @@
+/* 반응형 768px */
+@media (max-width: 768px) {
+    .inner {
+        width: 90%;
+    }
+    /* 상단 */
+    .gnb {
+        display: none;
+    }
+    .mb-btn {
+        display: block;
+    }
+    .pc-visual {
+        display: none;
+    }
+    .tablet-visual {
+        display: block;
+    }
+    /* content */
+    .content .inner {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .box {
+        width: 100%;
+    }
+    /* flex반응형 */
+    .cardList li {
+        width: calc((100% - 40px) / 3);
+    }
+    /* 하단 */
+    footer .inner {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* 반응형 480px */
+@media (max-width: 480px) {
+    /* flex반응형 */
+    .cardList li {
+        width: calc((100% - 20px) / 2);
+    }
+    /* 하단 */
+    .ft-br {
+        display: block;
+    }
+    .ft-hide {
+        display: none;
+    }
+}
+/* 반응형 390px */
+@media (max-width: 390px) {
+    .content .inner {
+        gap: 10px;
+    }
+    /* flex반응형 */
+    .cardList li {
+        width: 100%;
+    }
+    /* footer */
+    footer {
+        padding: 40px 0;
+    }
+    footer h2 {
+        font-size: 32px;
+        color: aqua;
+    }
+    footer a,
+    footer p {
+        font-size: 12px;
+    }
+    footer p {
+        margin-top: 10px;
+    }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .img-box {
+                width: 200px;
+                display: none;
+            }
+            /* pc */
+            .img1 {
+                display: block;
+            }
+            /* tablet - 768px */
+            @media (max-width: 768px) {
+                .img1 {
+                    display: none;
+                }
+                .img2 {
+                    width: 100%;
+                    max-width: 500px;
+                    min-width: 300px;
+                    /* width: 500px; */
+                    display: block;
+                    border-radius: 50%;
+                }
+            }
+            /* 480px */
+            /* @media (max-width: 480px) {
+                .img1 {
+                    display: block;
+                }
+                .img2 {
+                    display: none;
+                }
+                .img3 {
+                    display: block;
+                }
+            } */
+            /* 390px */
+            @media (max-width: 390px) {
+                /* img4만 보이게 */
+                .img4 {
+                    width: 100%;
+                    min-width: 290px;
+                    display: block;
+                    border-radius: 50%;
+                    box-shadow: 1px 1px 10px rgba(0,0,0,0.1);
+                }
+                .img1,.img3{
+                    display: none;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <img src="images/bg0.jpg" alt="" class="img-box img1" />
+        <img src="images/bg1.jpg" alt="" class="img-box img2" />
+        <img src="images/bg2.jpg" alt="" class="img-box img3" />
+        <img src="images/bg3.jpg" alt="" class="img-box img4" />
+    </body>
+</html>
